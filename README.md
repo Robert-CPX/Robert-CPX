@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Robert-CPX
 - 👨‍💻 I'm a Full Stack Developer
-- 👀 I’m interested in 🏋️🏂🏄🪂🤿🚗
+- ❤️‍🔥 🎸🏋️🏂🏄🪂🤿🚗🧑‍💻
 - 📫 How to reach me: hi@robbdev.xyz
 
 <!---
