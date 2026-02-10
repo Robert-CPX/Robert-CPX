@@ -1,7 +1,4 @@
-- 👋 Hi, I’m @Robert-CPX
-- 👨‍💻 I'm a Full Stack Developer
-- ❤️‍🔥 🎸🏋️🏂🏄🪂🤿🚗🧑‍💻
-- 📫 How to reach me: hi@robbdev.xyz
+Frontend Dev | AI Enthusiast | former iOS App Dev | work ❤️, live ❤️❤️
 
 <!---
 Robert-CPX/Robert-CPX is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
