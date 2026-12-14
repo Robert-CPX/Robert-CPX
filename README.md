@@ -1,4 +1,4 @@
-I am a software entertainer | work 🤡, live ❤️❤️
+I am a software entertainer | work ❤️, live ❤️❤️
 
 <!---
 Robert-CPX/Robert-CPX is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
